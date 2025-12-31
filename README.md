@@ -1,6 +1,6 @@
 # Taskflow Minimalist
 
-[![Deploy to Cloudflare][cloudflarebutton]]
+[![Deploy to Cloudflare][![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/paulweezydesign/taskflow-minimalist-productivity)]
 
 A production-ready full-stack application template built on Cloudflare Workers. Features a modern React frontend with shadcn/ui components, TypeScript, Tailwind CSS, server-side routing with Hono, and seamless integration for rapid development and deployment.
 
@@ -115,7 +115,7 @@ bun run deploy
 - Deploys Worker with SPA asset handling
 - Custom domain support via Cloudflare dashboard
 
-[![Deploy to Cloudflare][cloudflarebutton]]
+[![Deploy to Cloudflare][![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/paulweezydesign/taskflow-minimalist-productivity)]
 
 ### Production Tips
 
